@@ -1,2 +1,2 @@
-# PW28
+# Pegasus-Segmentazione-Clientela
 Repository del progetto PW28
